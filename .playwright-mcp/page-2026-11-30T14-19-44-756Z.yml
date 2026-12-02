@@ -1,0 +1,88 @@
+- generic [active] [ref=f60e1]:
+  - banner [ref=f60e2]:
+    - generic [ref=f60e5]:
+      - link [ref=f60e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f60e9]
+      - list [ref=f60e12]:
+        - listitem [ref=f60e13]:
+          - link " Home" [ref=f60e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f60e15]: 
+            - text: Home
+        - listitem [ref=f60e16]:
+          - link " Products" [ref=f60e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f60e18]: 
+            - text: Products
+        - listitem [ref=f60e19]:
+          - link " Cart" [ref=f60e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f60e21]: 
+            - text: Cart
+        - listitem [ref=f60e22]:
+          - link " Signup / Login" [ref=f60e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f60e24]: 
+            - text: Signup / Login
+        - listitem [ref=f60e25]:
+          - link " Test Cases" [ref=f60e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f60e27]: 
+            - text: Test Cases
+        - listitem [ref=f60e28]:
+          - link " API Testing" [ref=f60e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f60e30]: 
+            - text: API Testing
+        - listitem [ref=f60e31]:
+          - link " Video Tutorials" [ref=f60e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f60e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f60e34]:
+          - link " Contact us" [ref=f60e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f60e36]: 
+            - text: Contact us
+  - generic [ref=f60e37]:
+    - heading [level=2] [ref=f60e41]:
+      - text: Contact
+      - strong [ref=f60e42]: Us
+    - generic [ref=f60e43]:
+      - generic [ref=f60e45]:
+        - generic [ref=f60e46]: "Note: Below contact form is for testing purpose."
+        - heading "Get In Touch" [level=2] [ref=f60e47]
+        - generic [ref=f60e49]:
+          - textbox "Name" [ref=f60e51]
+          - textbox "Email" [ref=f60e53]
+          - textbox "Subject" [ref=f60e55]
+          - textbox "Your Message Here" [ref=f60e57]
+          - button "Choose File" [ref=f60e59]
+          - button "Submit" [ref=f60e61] [cursor=pointer]
+      - generic [ref=f60e63]:
+        - heading "Feedback For Us" [level=2] [ref=f60e64]
+        - generic [ref=f60e65]:
+          - paragraph [ref=f60e66]: We really appreciate your response to our website.
+          - paragraph [ref=f60e67]:
+            - text: Kindly share your feedback with us at
+            - link "feedback@automationexercise.com" [ref=f60e68] [cursor=pointer]:
+              - /url: mailto:feedback@automationexercise.com
+            - text: .
+          - paragraph [ref=f60e69]: If you have any suggestion areas or improvements, do let us know. We will definitely work on it.
+          - paragraph [ref=f60e70]: Thank you
+  - insertion [ref=f60e72]:
+    - generic [ref=f60e75]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f60e77]: Discover more
+      - link "Automation software tools" [ref=f60e78] [cursor=pointer]
+      - link "Workflow automation services" [ref=f60e83] [cursor=pointer]
+      - link "Business process automation" [ref=f60e88] [cursor=pointer]
+  - contentinfo [ref=f60e93]:
+    - generic [ref=f60e98]:
+      - heading "Subscription" [level=2] [ref=f60e99]
+      - generic [ref=f60e100]:
+        - textbox "Your email address" [ref=f60e101]
+        - button "" [ref=f60e102] [cursor=pointer]
+        - paragraph [ref=f60e104]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f60e108]: Copyright © 2021 All rights reserved
+  - text: 
